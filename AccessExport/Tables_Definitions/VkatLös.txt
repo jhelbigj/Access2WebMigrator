@@ -1,0 +1,19 @@
+﻿TABLE: VkatLös
+--------------------------------------------------------------------------------
+
+FIELDS:
+IDKategorienZuVertraegen | Type=Long | Size=4 | Required=False | Attributes=17
+QMNUM | Type=Text | Size=100 | Required=False | Attributes=2
+PVA_AUESE | Type=Text | Size=100 | Required=False | Attributes=2
+FileDate | Type=DateTime | Size=8 | Required=False | Attributes=1
+Kategorie | Type=Text | Size=50 | Required=False | Attributes=2
+Inbetriebnahme | Type=Text | Size=255 | Required=False | Attributes=2
+kWp | Type=Decimal | Size=16 | Required=False | Attributes=2
+Inbetrieb_TA | Type=DateTime | Size=8 | Required=False | Attributes=1
+GueltigVon | Type=DateTime | Size=8 | Required=False | Attributes=1
+GueltigBis | Type=DateTime | Size=8 | Required=False | Attributes=1
+Kriterien | Type=Text | Size=200 | Required=False | Attributes=2
+
+INDEXES:
+
+RELATIONS:

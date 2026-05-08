@@ -1,0 +1,12 @@
+﻿TABLE: tblOptionen
+--------------------------------------------------------------------------------
+
+FIELDS:
+OptionID | Type=Long | Size=4 | Required=False | Attributes=17
+Optionsname | Type=Text | Size=255 | Required=False | Attributes=2
+Optionswert | Type=Text | Size=255 | Required=False | Attributes=2
+
+INDEXES:
+PrimaryKey | Primary=True | Unique=True | Required=True
+
+RELATIONS:

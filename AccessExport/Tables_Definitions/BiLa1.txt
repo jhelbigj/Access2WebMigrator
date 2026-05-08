@@ -1,0 +1,13 @@
+﻿TABLE: BiLa1
+--------------------------------------------------------------------------------
+
+FIELDS:
+ID | Type=Long | Size=4 | Required=False | Attributes=18
+IDAO | Type=Double | Size=8 | Required=False | Attributes=2
+Bilanzierungsgebiet | Type=Text | Size=255 | Required=False | Attributes=2
+
+INDEXES:
+ID | Primary=True | Unique=True | Required=True
+IDAO | Primary=False | Unique=False | Required=False
+
+RELATIONS:

@@ -1,0 +1,6 @@
+﻿TreiberID;Treiber;SQLServerVersion;Beschreibung
+1;SQL Server Native Client 9.0;SQL Server 2005;Aktueller Treiber für SQL Server 2005
+2;SQL Server Native Client 10.0;SQL Server 2008 / R2;Aktueller Treiber für SQL Server 2008 und SQL Server 2008 R2
+3;SQL Server Native Client 11.0;SQL Server 2012;Aktueller Treiber für SQL Server 2012
+4;SQL Server;SQL Server 2000 höher;"""Alter"" Treiber ohne Unterstützung der Features von SQL Server 2005 und höher"
+5;ODBC Driver 13 for SQL Server;SQL Server 2014 und höher;Aktueller Treiber ab SQL Server 2014

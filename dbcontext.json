@@ -1,0 +1,5 @@
+{
+  "provider": "SqlServer",
+  "connectionString": "Server=ITPHANNB919;Database=Einspeiser;Trusted_Connection=True;TrustServerCertificate=True;",
+  "schema": "dbo"
+}

@@ -1,0 +1,14 @@
+﻿TABLE: BiLa2
+--------------------------------------------------------------------------------
+
+FIELDS:
+IDAO | Type=Double | Size=8 | Required=False | Attributes=2
+Bilanzierungsgebiet | Type=Text | Size=255 | Required=False | Attributes=2
+IDAOok | Type=Double | Size=8 | Required=False | Attributes=2
+BG | Type=Text | Size=255 | Required=False | Attributes=2
+
+INDEXES:
+IDAO | Primary=False | Unique=False | Required=False
+IDAOok | Primary=False | Unique=False | Required=False
+
+RELATIONS:

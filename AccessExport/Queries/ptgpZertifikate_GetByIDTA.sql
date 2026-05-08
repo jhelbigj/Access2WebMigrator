@@ -1,0 +1,1 @@
+﻿EXEC gpZertifikate_GetByIDTA 1113

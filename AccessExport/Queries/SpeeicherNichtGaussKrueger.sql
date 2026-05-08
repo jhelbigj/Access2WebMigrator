@@ -1,0 +1,3 @@
+﻿SELECT mastr_EinheitStromSpeicher.EinheitMastrNummer, SpeicherGaussKrueger.mastr_EinheitStromSpeicher.EinheitMastrNummer
+FROM mastr_EinheitStromSpeicher LEFT JOIN SpeicherGaussKrueger ON mastr_EinheitStromSpeicher.EinheitMastrNummer = SpeicherGaussKrueger.mastr_EinheitStromSpeicher.EinheitMastrNummer
+WHERE (((SpeicherGaussKrueger.mastr_EinheitStromSpeicher.EinheitMastrNummer) Is Null));

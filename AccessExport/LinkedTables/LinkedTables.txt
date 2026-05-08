@@ -1,0 +1,1352 @@
+﻿LINKED TABLE: Abrechnungsarten
+SourceTableName: dbo.Abrechnungsarten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AbrGeraete
+SourceTableName: dbo.AbrGeraete
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AccessErrorLog
+SourceTableName: dbo.AccessErrorLog
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: adm_ASCIICodes
+SourceTableName: adm.ASCIICodes
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Anlagen
+SourceTableName: dbo.Anlagen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AnlagenArchiv
+SourceTableName: dbo.AnlagenArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Anlagenarten
+SourceTableName: dbo.Anlagenarten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Anlagenzusammenfassungen
+SourceTableName: dbo.Anlagenzusammenfassungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AnlagenZuVertraegen
+SourceTableName: dbo.AnlagenZuVertraegen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AnlagenZuVertraegenArchiv
+SourceTableName: dbo.AnlagenZuVertraegenArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Anschlussobjekt
+SourceTableName: dbo.Anschlussobjekt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: AnschlussobjektArchiv
+SourceTableName: dbo.AnschlussobjektArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ArtenSchriftverkehr
+SourceTableName: dbo.ArtenSchriftverkehr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ArtenZertifikate
+SourceTableName: dbo.ArtenZertifikate
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Audits
+SourceTableName: dbo.Audits
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Auftraege
+SourceTableName: dbo.Auftraege
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Auftragsarten
+SourceTableName: dbo.Auftragsarten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Batteriespeicher
+SourceTableName: dbo.Batteriespeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Benutzerverwaltung
+SourceTableName: dbo.Benutzerverwaltung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: BenutzerZuNBP
+SourceTableName: dbo.BenutzerZuNBP
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: BG0326
+SourceTableName: BG$
+Connect: Excel 12.0 Xml;HDR=YES;IMEX=2;ACCDB=YES;DATABASE=C:\Users\D4136\OneDrive - Westfalen Weser Netz GmbH\Dokumente\Bahne_Soet_Christin_Stammdaten_für_Kaskade_110326.xlsx
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimAnlage
+SourceTableName: bi.DimAnlage
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimAnlage2
+SourceTableName: bi.DimAnlage2
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimAnlageDV
+SourceTableName: bi.DimAnlageDV
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimAuswertung
+SourceTableName: bi.DimAuswertung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimDate
+SourceTableName: bi.DimDate
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimVertrag
+SourceTableName: bi.DimVertrag
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimVertrag2
+SourceTableName: bi.DimVertrag2
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimVertragBericht
+SourceTableName: bi.DimVertragBericht
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_DimVertragDV
+SourceTableName: bi.DimVertragDV
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_FaktDv
+SourceTableName: bi.FaktDv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_FaktLeistungen
+SourceTableName: bi.FaktLeistungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_FaktLeistungen2
+SourceTableName: bi.FaktLeistungen2
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_ListeEinheitMastrNr
+SourceTableName: bi.ListeEinheitMastrNr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_Listen
+SourceTableName: bi.Listen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_MCode
+SourceTableName: bi.MCode
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: bi_TmpListe
+SourceTableName: bi.TmpListe
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Briefanreden
+SourceTableName: dbo.Briefanreden
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Bundeslaender
+SourceTableName: dbo.Bundeslaender
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: DatabaseLog
+SourceTableName: dbo.DatabaseLog
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Datenbasis
+SourceTableName: dbo.Datenbasis
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: DimAnlageBasis
+SourceTableName: dbo.DimAnlageBasis
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: DimAudit
+SourceTableName: dbo.DimAudit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Direktvermarktung
+SourceTableName: dbo.Direktvermarktung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: DirektvermarktungArchiv
+SourceTableName: dbo.DirektvermarktungArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: dtproperties
+SourceTableName: dbo.dtproperties
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: DvVertraege
+SourceTableName: dbo.DvVertraege
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EEGStammdaten
+SourceTableName: dbo.EEGStammdaten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EEGStatus
+SourceTableName: dbo.EEGStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EEGUmlage
+SourceTableName: dbo.EEGUmlage
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Einbaugruende
+SourceTableName: dbo.Einbaugruende
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Einspeisemanagement
+SourceTableName: dbo.Einspeisemanagement
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Einspeiser_Auftrag
+SourceTableName: dbo.Einspeiser_Auftrag
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_BenannteBereiche
+SourceTableName: EnBW.BenannteBereiche
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_ExportDetails
+SourceTableName: EnBW.ExportDetails
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_Exporte
+SourceTableName: EnBW.Exporte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_Rueckmeldungen
+SourceTableName: EnBW.Rueckmeldungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_RueckmeldungenRohdaten
+SourceTableName: EnBW.RueckmeldungenRohdaten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: EnBW_Transfers
+SourceTableName: EnBW.Transfers
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Energieart
+SourceTableName: dbo.Energieart
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: FaktLeistungenAnlage
+SourceTableName: dbo.FaktLeistungenAnlage
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: FehlendeVerguetungskategorien
+SourceTableName: dbo.FehlendeVerguetungskategorien
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Fehlerinfos
+SourceTableName: dbo.Fehlerinfos
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Fernsteuerbarkeit
+SourceTableName: dbo.Fernsteuerbarkeit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Foerdervermerk
+SourceTableName: dbo.Foerdervermerk
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Geschaeftspartner
+SourceTableName: dbo.Geschaeftspartner
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: GeschaeftspartnerArchiv
+SourceTableName: dbo.GeschaeftspartnerArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Hersteller
+SourceTableName: dbo.Hersteller
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: KategorienZuVertraegen
+SourceTableName: dbo.KategorienZuVertraegen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: KategorienZuVertraegenArchiv
+SourceTableName: dbo.KategorienZuVertraegenArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Komponenten
+SourceTableName: dbo.Komponenten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: KomponentenArten
+SourceTableName: dbo.KomponentenArten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Konstanten
+SourceTableName: dbo.Konstanten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: KorrekturvorschlagParams
+SourceTableName: dbo.KorrekturvorschlagParams
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Kreise
+SourceTableName: dbo.Kreise
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Marktmodelle
+SourceTableName: dbo.Marktmodelle
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AbzurufendeAnlagenEEG
+SourceTableName: mastr.AbzurufendeAnlagenEEG
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageEegBiomasse
+SourceTableName: mastr.AnlageEegBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageEegSolar
+SourceTableName: mastr.AnlageEegSolar
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageEegSpeicher
+SourceTableName: mastr.AnlageEegSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageEegWasser
+SourceTableName: mastr.AnlageEegWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageEegWind
+SourceTableName: mastr.AnlageEegWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AnlageKwk
+SourceTableName: mastr.AnlageKwk
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_ArtenEinheit
+SourceTableName: mastr.ArtenEinheit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Aufrufe
+SourceTableName: mastr.Aufrufe
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AufrufeBasis
+SourceTableName: mastr.AufrufeBasis
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AufrufeDirekt
+SourceTableName: mastr.AufrufeDirekt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AufrufeGruppen
+SourceTableName: mastr.AufrufeGruppen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AufrufeReihenfolge
+SourceTableName: mastr.AufrufeReihenfolge
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_AufrufeSQL
+SourceTableName: mastr.AufrufeSQL
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Bilanzierungsgebiete
+SourceTableName: mastr.Bilanzierungsgebiete
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_DeleteNetzanschlusspunkt
+SourceTableName: mastr.DeleteNetzanschlusspunkt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitAenderungZuordnung
+SourceTableName: mastr.EinheitAenderungZuordnung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitBiomasse
+SourceTableName: mastr.EinheitBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Einheiten
+SourceTableName: mastr.Einheiten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitenGeloescht
+SourceTableName: mastr.EinheitenGeloescht
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitenMitStatus
+SourceTableName: mastr.EinheitenMitStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitenUmziehen
+SourceTableName: mastr.EinheitenUmziehen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitGenehmigung
+SourceTableName: mastr.EinheitGenehmigung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitMitOrtUndPlz
+SourceTableName: mastr.EinheitMitOrtUndPlz
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitSolar
+SourceTableName: mastr.EinheitSolar
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitStromSpeicher
+SourceTableName: mastr.EinheitStromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitVerbrennung
+SourceTableName: mastr.EinheitVerbrennung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitWasser
+SourceTableName: mastr.EinheitWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_EinheitWind
+SourceTableName: mastr.EinheitWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Ertuechtigung
+SourceTableName: mastr.Ertuechtigung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_GetListeMeineNetzanschlusspunkteParameter
+SourceTableName: mastr.GetListeMeineNetzanschlusspunkteParameter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_GetLokationStromVerbraucherAntwort
+SourceTableName: mastr.GetLokationStromVerbraucherAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Katalogkategorie
+SourceTableName: mastr.Katalogkategorie
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Katalogwert
+SourceTableName: mastr.Katalogwert
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitAnlagenbetreiberAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitAnlagenbetreiberAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitBiomasseAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitBiomasseAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitStromSpeicherAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitStromSpeicherAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitVerbrennungAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitVerbrennungAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitWasserAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitWasserAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_KorrekturVorschlagEinheitWindAntwort
+SourceTableName: mastr.KorrekturVorschlagEinheitWindAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Logging
+SourceTableName: mastr.Logging
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Lokationen
+SourceTableName: mastr.Lokationen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Mahnungen
+SourceTableName: mastr.Mahnungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_MahnungenGesamt
+SourceTableName: mastr.MahnungenGesamt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_MarktakteurAntwort
+SourceTableName: mastr.MarktakteurAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Marktakteure
+SourceTableName: mastr.Marktakteure
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Marktrollen
+SourceTableName: mastr.Marktrollen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_NAPAnlegen
+SourceTableName: mastr.NAPAnlegen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Netz
+SourceTableName: mastr.Netz
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_NetzanschlusspunkteStrom
+SourceTableName: mastr.NetzanschlusspunkteStrom
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_NetzanschlusspunktStromUndGas
+SourceTableName: mastr.NetzanschlusspunktStromUndGas
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Netzbetreiberpruefung
+SourceTableName: mastr.Netzbetreiberpruefung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Netzbetreiberzuordnung
+SourceTableName: mastr.Netzbetreiberzuordnung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_NutsZweiRegion
+SourceTableName: mastr.NutsZweiRegion
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_Rollen
+SourceTableName: mastr.Rollen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetAntragAufFristverlaengerung
+SourceTableName: mastr.SetAntragAufFristverlaengerung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetDatenKorrekturErforderlich
+SourceTableName: mastr.SetDatenKorrekturErforderlich
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetDatenKorrekturErforderlichAntwort
+SourceTableName: mastr.SetDatenKorrekturErforderlichAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetEegAnlagenschluessel
+SourceTableName: mastr.SetEegAnlagenschluessel
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKlaerungErforderlich
+SourceTableName: mastr.SetKlaerungErforderlich
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitAnlagenbetreiber
+SourceTableName: mastr.SetKorrekturVorschlagEinheitAnlagenbetreiber
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitBiomasse
+SourceTableName: mastr.SetKorrekturVorschlagEinheitBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitSolar
+SourceTableName: mastr.SetKorrekturVorschlagEinheitSolar
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitStromSpeicher
+SourceTableName: mastr.SetKorrekturVorschlagEinheitStromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitVerbrennung
+SourceTableName: mastr.SetKorrekturVorschlagEinheitVerbrennung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitWasser
+SourceTableName: mastr.SetKorrekturVorschlagEinheitWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetKorrekturVorschlagEinheitWind
+SourceTableName: mastr.SetKorrekturVorschlagEinheitWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetNBPStatus
+SourceTableName: mastr.SetNBPStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetNetzanschlusspunktStromErzeuger
+SourceTableName: mastr.SetNetzanschlusspunktStromErzeuger
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_SetNetzanschlusspunktStromErzeugerAntwort
+SourceTableName: mastr.SetNetzanschlusspunktStromErzeugerAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_StatusInternLokation
+SourceTableName: mastr.StatusInternLokation
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_StatusInternNBP
+SourceTableName: mastr.StatusInternNBP
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_StromErzeugerLokationen
+SourceTableName: mastr.StromErzeugerLokationen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_StromSpeicher
+SourceTableName: mastr.StromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_TicketMitStatus
+SourceTableName: mastr.TicketMitStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_VerknuepfteEinheit
+SourceTableName: mastr.VerknuepfteEinheit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_VerschiebeEinheitZuNeuerLokationParameter
+SourceTableName: mastr.VerschiebeEinheitZuNeuerLokationParameter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_vwAufrufe
+SourceTableName: mastr.vwAufrufe
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_vwAufrufeDirekt
+SourceTableName: mastr.vwAufrufeDirekt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_vwLokationsstatus
+SourceTableName: mastr.vwLokationsstatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastr_vwUebersichtNBP
+SourceTableName: mastr.vwUebersichtNBP
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimEinheit
+SourceTableName: mastrG.DimEinheit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimEinheitArchiv
+SourceTableName: mastrG.DimEinheitArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimEinheitSicherung
+SourceTableName: mastrG.DimEinheitSicherung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimKorrekturvorschlag
+SourceTableName: mastrG.DimKorrekturvorschlag
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimMarktakteur
+SourceTableName: mastrG.DimMarktakteur
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimNetzbetreiberpruefung
+SourceTableName: mastrG.DimNetzbetreiberpruefung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_DimNetzbetreiberpruefungStatusIntern
+SourceTableName: mastrG.DimNetzbetreiberpruefungStatusIntern
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_Fakten
+SourceTableName: mastrG.Fakten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrG_FaktIdentifikation
+SourceTableName: mastrG.FaktIdentifikation
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_AppTrigger
+SourceTableName: mastrn.AppTrigger
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_NetzbetreiberpruefungsStatus
+SourceTableName: mastrn.NetzbetreiberpruefungsStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_vwEinheitenUmziehen
+SourceTableName: mastrn.vwEinheitenUmziehen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_vwMaStRBasis
+SourceTableName: mastrn.vwMaStRBasis
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_vwMaStRBasisMaStRTabellen
+SourceTableName: mastrn.vwMaStRBasisMaStRTabellen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: mastrn_vwNAPBasis
+SourceTableName: mastrn.vwNAPBasis
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Messarten
+SourceTableName: dbo.Messarten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Messkonzepte
+SourceTableName: dbo.Messkonzepte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Messpreisprodukte
+SourceTableName: dbo.Messpreisprodukte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: MesspreisprodukteZuVertraegen
+SourceTableName: dbo.MesspreisprodukteZuVertraegen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Messsysteme
+SourceTableName: dbo.Messsysteme
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: MesssystemZuUkenn
+SourceTableName: dbo.MesssystemZuUkenn
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: MySequence
+SourceTableName: dbo.MySequence
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Nachtkennzeichen
+SourceTableName: dbo.Nachtkennzeichen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Netzbereiche
+SourceTableName: dbo.Netzbereiche
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: NetzbereicheAnlage
+SourceTableName: dbo.NetzbereicheAnlage
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Netzgebiete
+SourceTableName: dbo.Netzgebiete
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Netzgebiete2016
+SourceTableName: dbo.Netzgebiete2016
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Netzzugangsebenen
+SourceTableName: dbo.Netzzugangsebenen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Nums
+SourceTableName: dbo.Nums
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Optionen
+SourceTableName: dbo.Optionen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Optionswerte
+SourceTableName: dbo.Optionswerte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rd20_SteuerbareRessourcen
+SourceTableName: rd20.SteuerbareRessourcen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rd20_TechnischeRessourcen
+SourceTableName: rd20.TechnischeRessourcen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rd20_TRSRzuTA
+SourceTableName: rd20.TRSRzuTA
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Regionalstruktur
+SourceTableName: dbo.Regionalstruktur
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwAuswertungKVs
+SourceTableName: rep.vwAuswertungKVs
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwEinheitUmziehenFehlerliste
+SourceTableName: rep.vwEinheitUmziehenFehlerliste
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwNAPAnlegenFehlerliste
+SourceTableName: rep.vwNAPAnlegenFehlerliste
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwSetNBPStatusAbgeschlossenFehlerliste
+SourceTableName: rep.vwSetNBPStatusAbgeschlossenFehlerliste
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwSetNBPStatusAblehnenFehlerliste
+SourceTableName: rep.vwSetNBPStatusAblehnenFehlerliste
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: rep_vwSetNBPStatusDatenkorrekturErforderlichFehlerliste
+SourceTableName: rep.vwSetNBPStatusDatenkorrekturErforderlichFehlerliste
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: RepInfos
+SourceTableName: dbo.RepInfos
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Ribbons
+SourceTableName: dbo.Ribbons
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_Anlagenschluessel
+SourceTableName: sap.Anlagenschluessel
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_AnlagenschluesselStaging
+SourceTableName: sap.AnlagenschluesselStaging
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_Arbeitsvorrat
+SourceTableName: sap.Arbeitsvorrat
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_Arbeitsvorrat_Logging
+SourceTableName: sap.Arbeitsvorrat_Logging
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_ArbeitsvorratStatus
+SourceTableName: sap.ArbeitsvorratStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_ArtDatenuebernahme
+SourceTableName: sap.ArtDatenuebernahme
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_connobj
+SourceTableName: sap.connobj
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_contr
+SourceTableName: sap.contr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_CsvDaten
+SourceTableName: sap.CsvDaten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_facility
+SourceTableName: sap.facility
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_Fehlermeldungen
+SourceTableName: sap.Fehlermeldungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_Files
+SourceTableName: sap.Files
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_ImportArten
+SourceTableName: sap.ImportArten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_ImportAudits
+SourceTableName: sap.ImportAudits
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_inverter
+SourceTableName: sap.inverter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_module
+SourceTableName: sap.module
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_partner
+SourceTableName: sap.partner
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_premises
+SourceTableName: sap.premises
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sap_tech_facility
+SourceTableName: sap.tech_facility
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_connobj
+SourceTableName: sapG.connobj
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_contr
+SourceTableName: sapG.contr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_facility
+SourceTableName: sapG.facility
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_inverter
+SourceTableName: sapG.inverter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_module
+SourceTableName: sapG.module
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_partner
+SourceTableName: sapG.partner
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_premises
+SourceTableName: sapG.premises
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_tech_facility
+SourceTableName: sapG.tech_facility
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sapG_zaehlerTmp
+SourceTableName: sapG.zaehlerTmp
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Schriftverkehr
+SourceTableName: dbo.Schriftverkehr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: SchriftverkehrArchiv
+SourceTableName: dbo.SchriftverkehrArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Skripte
+SourceTableName: dbo.Skripte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ssis_Logging
+SourceTableName: ssis.Logging
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ssis_WasGelaufen
+SourceTableName: ssis.WasGelaufen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: StammdatenLang
+SourceTableName: dbo.StammdatenLang
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: StatusA
+SourceTableName: dbo.StatusA
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: StatusTA
+SourceTableName: dbo.StatusTA
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sys_trace_xe_action_map
+SourceTableName: sys.trace_xe_action_map
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sys_trace_xe_event_map
+SourceTableName: sys.trace_xe_event_map
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: sysdiagrams
+SourceTableName: dbo.sysdiagrams
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: TechnAnlagen
+SourceTableName: dbo.TechnAnlagen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: TechnAnlagenAnlagenzusammenfassungen
+SourceTableName: dbo.TechnAnlagenAnlagenzusammenfassungen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: TechnAnlagenArchiv
+SourceTableName: dbo.TechnAnlagenArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: TmpWerte
+SourceTableName: dbo.TmpWerte
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: vbs
+SourceTableName: dbo.vbs
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Verbrauchsstellen
+SourceTableName: dbo.Verbrauchsstellen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VerbrauchsstellenArchiv
+SourceTableName: dbo.VerbrauchsstellenArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Verguetungskategorien
+SourceTableName: dbo.Verguetungskategorien
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VerguetungskategorienArchiv
+SourceTableName: dbo.VerguetungskategorienArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VerguetungskategorienVNne
+SourceTableName: dbo.VerguetungskategorienVNne
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VerguetungskategorienVNneArchiv
+SourceTableName: dbo.VerguetungskategorienVNneArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Vertraege
+SourceTableName: dbo.Vertraege
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VertraegeArchiv
+SourceTableName: dbo.VertraegeArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Vertragsinfos
+SourceTableName: dbo.Vertragsinfos
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VNB0326
+SourceTableName: VNB$
+Connect: Excel 12.0 Xml;HDR=YES;IMEX=2;ACCDB=YES;DATABASE=C:\Users\D4136\OneDrive - Westfalen Weser Netz GmbH\Dokumente\Bahne_Soet_Christin_Stammdaten_für_Kaskade_110326.xlsx
+--------------------------------------------------------------------------------
+LINKED TABLE: Vorgaenge
+SourceTableName: dbo.Vorgaenge
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: VorgaengeArchiv
+SourceTableName: dbo.VorgaengeArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: vwLogAnalyse
+SourceTableName: dbo.vwLogAnalyse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: vwStammdatenKurz
+SourceTableName: dbo.vwStammdatenKurz
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: WWE\a-J89290___EFMigrationsHistory
+SourceTableName: WWE\a-J89290.__EFMigrationsHistory
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: WWE\a-P81123___EFMigrationsHistory
+SourceTableName: WWE\a-P81123.__EFMigrationsHistory
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: WWE\J89290_Mahnungen_gesamt
+SourceTableName: WWE\J89290.Mahnungen_gesamt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: WWE\J89290_Mahnungengesamt
+SourceTableName: WWE\J89290.Mahnungengesamt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: X4_Zuordnungsliste_Mastr
+SourceTableName: X4.Zuordnungsliste_Mastr
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageEegBiomasse
+SourceTableName: xmastr.AnlageEegBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageEegSolar
+SourceTableName: xmastr.AnlageEegSolar
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageEegSpeicher
+SourceTableName: xmastr.AnlageEegSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageEegWasser
+SourceTableName: xmastr.AnlageEegWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageEegWind
+SourceTableName: xmastr.AnlageEegWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_AnlageKwk
+SourceTableName: xmastr.AnlageKwk
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Bilanzierungsgebiete
+SourceTableName: xmastr.Bilanzierungsgebiete
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_DeleteNetzanschlusspunkt
+SourceTableName: xmastr.DeleteNetzanschlusspunkt
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_duplicate_table
+SourceTableName: xmastr.duplicate_table
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_duplicate_table_TicketMitStatus
+SourceTableName: xmastr.duplicate_table_TicketMitStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitAenderungZuordnung
+SourceTableName: xmastr.EinheitAenderungZuordnung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitBiomasse
+SourceTableName: xmastr.EinheitBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Einheiten
+SourceTableName: xmastr.Einheiten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitenMitStatus
+SourceTableName: xmastr.EinheitenMitStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitGenehmigung
+SourceTableName: xmastr.EinheitGenehmigung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitMitOrtUndPlz
+SourceTableName: xmastr.EinheitMitOrtUndPlz
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitSolar
+SourceTableName: xmastr.EinheitSolar
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitStromSpeicher
+SourceTableName: xmastr.EinheitStromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitVerbrennung
+SourceTableName: xmastr.EinheitVerbrennung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitWasser
+SourceTableName: xmastr.EinheitWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_EinheitWind
+SourceTableName: xmastr.EinheitWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Ertuechtigung
+SourceTableName: xmastr.Ertuechtigung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_GetListeMeineNetzanschlusspunkteParameter
+SourceTableName: xmastr.GetListeMeineNetzanschlusspunkteParameter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_GetLokationStromVerbraucherAntwort
+SourceTableName: xmastr.GetLokationStromVerbraucherAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Katalogkategorie
+SourceTableName: xmastr.Katalogkategorie
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Katalogwert
+SourceTableName: xmastr.Katalogwert
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitAnlagenbetreiberAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitAnlagenbetreiberAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitBiomasseAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitBiomasseAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitStromSpeicherAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitStromSpeicherAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitVerbrennungAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitVerbrennungAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitWasserAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitWasserAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_KorrekturVorschlagEinheitWindAntwort
+SourceTableName: xmastr.KorrekturVorschlagEinheitWindAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Logging
+SourceTableName: xmastr.Logging
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_logging_20241127
+SourceTableName: xmastr.logging_20241127
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Lokationen
+SourceTableName: xmastr.Lokationen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_MarktakteurAntwort
+SourceTableName: xmastr.MarktakteurAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Marktakteure
+SourceTableName: xmastr.Marktakteure
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Marktrollen
+SourceTableName: xmastr.Marktrollen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Netz
+SourceTableName: xmastr.Netz
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_NetzanschlusspunkteStrom
+SourceTableName: xmastr.NetzanschlusspunkteStrom
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_NetzanschlusspunktStromUndGas
+SourceTableName: xmastr.NetzanschlusspunktStromUndGas
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Netzbetreiberpruefung
+SourceTableName: xmastr.Netzbetreiberpruefung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_Netzbetreiberzuordnung
+SourceTableName: xmastr.Netzbetreiberzuordnung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_NutsZweiRegion
+SourceTableName: xmastr.NutsZweiRegion
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetAntragAufFristverlaengerung
+SourceTableName: xmastr.SetAntragAufFristverlaengerung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetAntragAufFristverlaengerungAntwort
+SourceTableName: xmastr.SetAntragAufFristverlaengerungAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetDatenKorrekturErforderlich
+SourceTableName: xmastr.SetDatenKorrekturErforderlich
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetDatenKorrekturErforderlichAntwort
+SourceTableName: xmastr.SetDatenKorrekturErforderlichAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetEegAnlagenschluessel
+SourceTableName: xmastr.SetEegAnlagenschluessel
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetEegAnlagenschluesselAntwort
+SourceTableName: xmastr.SetEegAnlagenschluesselAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKlaerungErforderlichAntwort
+SourceTableName: xmastr.SetKlaerungErforderlichAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitAnlagenbetreiber
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitAnlagenbetreiber
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturvorschlagEinheitAntwort
+SourceTableName: xmastr.SetKorrekturvorschlagEinheitAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitBiomasse
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitBiomasse
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitStromSpeicher
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitStromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitVerbrennung
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitVerbrennung
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitWasser
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitWasser
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetKorrekturVorschlagEinheitWind
+SourceTableName: xmastr.SetKorrekturVorschlagEinheitWind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetNetzanschlusspunktStromErzeuger
+SourceTableName: xmastr.SetNetzanschlusspunktStromErzeuger
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetNetzanschlusspunktStromErzeugerAntwort
+SourceTableName: xmastr.SetNetzanschlusspunktStromErzeugerAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetNetzbetreiberNichtZustaendigAntwort
+SourceTableName: xmastr.SetNetzbetreiberNichtZustaendigAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_SetNetzbetreiberpruefungAbgeschlossenAntwort
+SourceTableName: xmastr.SetNetzbetreiberpruefungAbgeschlossenAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_StromErzeugerLokationen
+SourceTableName: xmastr.StromErzeugerLokationen
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_StromSpeicher
+SourceTableName: xmastr.StromSpeicher
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_TicketMitStatus
+SourceTableName: xmastr.TicketMitStatus
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_VerknuepfteEinheit
+SourceTableName: xmastr.VerknuepfteEinheit
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_VerschiebeEinheitZuNeuerLokationAntwort
+SourceTableName: xmastr.VerschiebeEinheitZuNeuerLokationAntwort
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: xmastr_VerschiebeEinheitZuNeuerLokationParameter
+SourceTableName: xmastr.VerschiebeEinheitZuNeuerLokationParameter
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Zaehler
+SourceTableName: dbo.Zaehler
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ZaehlerArchiv
+SourceTableName: dbo.ZaehlerArchiv
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Zaehlerarten
+SourceTableName: dbo.Zaehlerarten
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: ZaehlerTarif
+SourceTableName: dbo.ZaehlerTarif
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Zertifikate
+SourceTableName: dbo.Zertifikate
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: zusatzwind
+SourceTableName: dbo.zusatzwind
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------
+LINKED TABLE: Zuschlaege
+SourceTableName: dbo.Zuschlaege
+Connect: ODBC;DRIVER=SQL Server;SERVER=exwwewvz18226\DBMPWWE01, 6201;Trusted_Connection=Yes;APP=Microsoft Office;DATABASE=Einspeiser
+--------------------------------------------------------------------------------

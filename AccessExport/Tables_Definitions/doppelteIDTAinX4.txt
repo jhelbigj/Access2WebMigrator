@@ -1,0 +1,10 @@
+﻿TABLE: doppelteIDTAinX4
+--------------------------------------------------------------------------------
+
+FIELDS:
+IDTA | Type=Long | Size=4 | Required=False | Attributes=1
+AnzahlvonIDTA | Type=Long | Size=4 | Required=False | Attributes=2
+
+INDEXES:
+
+RELATIONS:

@@ -1,0 +1,1 @@
+﻿EXEC mastr.gpSolarLageEnum

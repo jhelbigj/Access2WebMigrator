@@ -1,0 +1,17 @@
+{
+  "profiles": {
+    "Access2WebMigrator": {
+      "commandName": "Project",
+      "commandLineArgs": "--access-db-path \"C:\\Users\\jhelbigj\\projekte\\WWN\\Einspeiser\\Tasks\\Task-368_WSDL_26.1\\Einspeiser_8.12.accdb\" --force --generate-blazor-ui-stubs",
+      "workingDirectory": "C:\\Users\\jhelbigj\\projekte\\trics\\Access2WebMigrator"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    },
+    "helpanzeige": {
+      "commandName": "Project",
+      "commandLineArgs": "--help",
+      "workingDirectory": "C:\\Users\\jhelbigj\\projekte\\trics\\Access2WebMigrator"
+    }
+  }
+}

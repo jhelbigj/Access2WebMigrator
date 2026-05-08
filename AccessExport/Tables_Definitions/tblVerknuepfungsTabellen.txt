@@ -1,0 +1,12 @@
+﻿TABLE: tblVerknuepfungsTabellen
+--------------------------------------------------------------------------------
+
+FIELDS:
+ID | Type=Long | Size=4 | Required=False | Attributes=17
+Schema | Type=Text | Size=255 | Required=False | Attributes=2
+TabelleView | Type=Text | Size=255 | Required=True | Attributes=2
+
+INDEXES:
+PrimaryKey | Primary=True | Unique=True | Required=True
+
+RELATIONS:

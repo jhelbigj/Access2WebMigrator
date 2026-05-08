@@ -1,0 +1,11 @@
+﻿TABLE: vNB
+--------------------------------------------------------------------------------
+
+FIELDS:
+IDAO | Type=Double | Size=8 | Required=False | Attributes=2
+vNB | Type=Text | Size=255 | Required=False | Attributes=2
+
+INDEXES:
+IDAO | Primary=False | Unique=False | Required=False
+
+RELATIONS:

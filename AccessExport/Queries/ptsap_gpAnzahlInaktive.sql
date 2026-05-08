@@ -1,0 +1,1 @@
+﻿EXEC sap.gpAnzahlInaktive

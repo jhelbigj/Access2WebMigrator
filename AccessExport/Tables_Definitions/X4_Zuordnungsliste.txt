@@ -1,0 +1,37 @@
+﻿TABLE: X4_Zuordnungsliste
+--------------------------------------------------------------------------------
+
+FIELDS:
+IDZuordnung | Type=Long | Size=4 | Required=False | Attributes=17
+IDTA | Type=Long | Size=4 | Required=False | Attributes=1
+IDAnl | Type=Long | Size=4 | Required=False | Attributes=1
+IDAO | Type=Long | Size=4 | Required=False | Attributes=1
+EinheitMastrNummer | Type=Text | Size=15 | Required=True | Attributes=2
+EegMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+KwkMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+LokationsMastrNummerTemp | Type=Text | Size=15 | Required=False | Attributes=2
+LokationsMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+GenMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+SpeMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+MarktakteurMastrNummer | Type=Text | Size=15 | Required=False | Attributes=2
+NetzanschlusspunktMastrNummer | Type=Text | Size=155 | Required=False | Attributes=2
+Registrierungsdatum | Type=DateTime | Size=8 | Required=False | Attributes=1
+EinheitGeloescht | Type=Boolean | Size=1 | Required=False | Attributes=1
+MarktakteurGeloescht | Type=Boolean | Size=1 | Required=False | Attributes=1
+aktiv | Type=Boolean | Size=1 | Required=False | Attributes=1
+
+INDEXES:
+EegMastrNummer | Primary=False | Unique=False | Required=False
+EinheitMastrNummer | Primary=False | Unique=False | Required=False
+GenMastrNummer | Primary=False | Unique=False | Required=False
+idAnl | Primary=False | Unique=False | Required=False
+idAO | Primary=False | Unique=False | Required=False
+IDTA | Primary=False | Unique=False | Required=False
+KwkMastrNummer | Primary=False | Unique=False | Required=False
+LokationsMastrNummer | Primary=False | Unique=False | Required=False
+MarktakteurMastrNummer | Primary=False | Unique=False | Required=False
+NetzanschlusspunktMastrNummer | Primary=False | Unique=False | Required=False
+PrimaryKey | Primary=True | Unique=True | Required=True
+SpeMastrNummer | Primary=False | Unique=False | Required=False
+
+RELATIONS:

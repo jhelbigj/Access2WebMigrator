@@ -1,0 +1,41 @@
+VERSION 1.0 CLASS
+BEGIN
+  MultiUse = -1  'True
+END
+Attribute VB_Name = "FormatierungExcel_SAP_ImportierteDateien"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = False
+Attribute VB_Exposed = False
+' Module     : FormatierungExcel_SAP_ImportierteDateien
+' Description:
+' Procedures : IFormatierungExcel_Formatieren(objWS As Excel.Worksheet)
+' Modified   :
+
+'
+' --------------------------------------------------
+Option Compare Database
+Option Explicit
+
+Implements IFormatierungExcel
+
+Private Sub IFormatierungExcel_Formatieren(objWs As Excel.Worksheet)
+    ' Comments:
+    ' Params  : objWS
+    ' Modified:
+
+    On Error GoTo PROC_ERR
+
+    objWs.Columns("A:A").HorizontalAlignment = xlCenter
+    objWs.Columns("C:C").HorizontalAlignment = xlCenter
+    objWs.Columns("D:D").HorizontalAlignment = xlCenter
+    objWs.Columns("E:E").NumberFormat = "dd/mm/yy h:mm;@"
+
+PROC_EXIT:
+    Exit Sub
+
+PROC_ERR:
+    Err.Raise Err.Number
+
+End Sub
+

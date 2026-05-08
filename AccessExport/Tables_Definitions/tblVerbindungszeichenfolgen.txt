@@ -1,0 +1,25 @@
+﻿TABLE: tblVerbindungszeichenfolgen
+--------------------------------------------------------------------------------
+
+FIELDS:
+VerbindungszeichenfolgeID | Type=Long | Size=4 | Required=False | Attributes=17
+Bezeichnung | Type=Text | Size=255 | Required=False | Attributes=2
+SQLServer | Type=Text | Size=255 | Required=False | Attributes=2
+Datenbank | Type=Text | Size=255 | Required=False | Attributes=2
+TrustedConnection | Type=Boolean | Size=1 | Required=False | Attributes=1
+Benutzername | Type=Text | Size=255 | Required=False | Attributes=2
+Kennwort | Type=Text | Size=255 | Required=False | Attributes=2
+TreiberID | Type=Long | Size=4 | Required=False | Attributes=1
+Verbindungszeichenfolge | Type=Memo/LongText | Size=0 | Required=False | Attributes=2
+Connectionstring | Type=Memo/LongText | Size=0 | Required=False | Attributes=2
+Aktiv | Type=Boolean | Size=1 | Required=False | Attributes=1
+Port | Type=Long | Size=4 | Required=False | Attributes=1
+
+INDEXES:
+Benutzername | Primary=False | Unique=False | Required=False
+Bezeichnung | Primary=False | Unique=False | Required=False
+ConnectionID | Primary=False | Unique=False | Required=False
+PrimaryKey | Primary=True | Unique=True | Required=True
+TreiberID | Primary=False | Unique=False | Required=False
+
+RELATIONS:

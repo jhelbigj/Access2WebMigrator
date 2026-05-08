@@ -1,0 +1,14 @@
+﻿TABLE: tblTreiber
+--------------------------------------------------------------------------------
+
+FIELDS:
+TreiberID | Type=Long | Size=4 | Required=True | Attributes=1
+Treiber | Type=Text | Size=255 | Required=False | Attributes=2
+SQLServerVersion | Type=Text | Size=255 | Required=False | Attributes=2
+Beschreibung | Type=Memo/LongText | Size=0 | Required=False | Attributes=2
+
+INDEXES:
+DriverID | Primary=False | Unique=False | Required=False
+PrimaryKey | Primary=True | Unique=True | Required=True
+
+RELATIONS:
